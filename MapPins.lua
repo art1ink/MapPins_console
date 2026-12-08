@@ -3799,67 +3799,54 @@ wrothgar_base={{.194,.673,3},{.195,.772,4},{.198,.678,3},{.203,.789,2},{.203,.78
 }
 end
 local FishingZones={
-	[2]=471,--Glenumbra
-	[4]=472,--Stormhaven
-	[5]=473,--Rivenspire
-	[8]=4766,--Jerall
-	[9]=477,--Stonefalls
-	[10]=478,--Deshaan
-	[11]=486,--Malabal Tor
-	[14]=475,--Bangkorai
-	[15]=480,--Eastmarch
-	[16]=481,--Rift
-	[17]=474,--Alik'r Desert
-	[18]=485,--Greenshade
-	[19]=479,--Shadowfen
-	[38]=489,--Cyrodiil
-	[154]=490,--Coldhabour
-	[178]=483,--Auridon
-	[179]=487,--Reaper's March
-	[180]=484,--Grahtwood
-	[501]=916,--Carglorn
-	[109]=493,--Bleakrock
-	[305]=491,--Stros M'Kai
-	[306]=491,--Betnikh
-	[307]=492,--Khenarthi's Roost
+	[3]=471,--Glenumbra
+	[19]=472,--Stormhaven
+	[20]=473,--Rivenspire
+	[41]=477,--Stonefalls
+	[57]=478,--Deshaan
+	[58]=486,--Malabal Tor
+	[92]=475,--Bangkorai
+	[101]=480,--Eastmarch
+	[103]=481,--Rift
+	[104]=474,--Alik'r Desert
+	[108]=485,--Greenshade
+	[117]=479,--Shadowfen
+	[181]=489,--Cyrodiil
+	[255]=490,--Coldhabour
+	[381]=483,--Auridon
+	[382]=487,--Reaper's March
+	[383]=484,--Grahtwood
+	[888]=916,--Carglorn
+	[280]=493,--Bleakrock
+	[534]=491,--Stros M'Kai
+	[535]=491,--Betnikh
+	[537]=492,--Khenarthi's Roost
 	--DLC
-	[347]=1186,--Imperial City
-	[380]=1340,--Wrothgar
-	[443]=1351,--Hew's Bane
-	[449]=1431,--Gold Coast
-	[468]=1882,--Vvardenfell
-	[590]=2027,--Clockwork City
-	[591]=2027,--Clockwork City Brass Fortress
-	[617]=2191,--Summerset
-	[633]=2240,--Arteum
-	[408]=2295,--Murkmire
-	[682]=2412,--Northern Elsweyr
-	[721]=2566,--Southern Elsweyr
-	[744]=2655,--Greymoor: Western Skyrim
-	[745]=2655,--Greymoor: Blackreach: Greymoor Caverns
-	[784]=2861,--Markarth: The Reach
-	[785]=2861,--Markarth: Blackreach: Arkthzand Cavern
-	[835]=2981,--Blackwood
-	[858]=3144,--Deadlands
-	[884]=3269,--High Isle
-	[931]=3500,--Firesong
-	[960]=3636,--Necrom
-	[959]=3636,--Apocrypha
-	[983]=3948,--Gold Road
-	[1034]=4404,--West/East Solstice
-	bleakrockvillage_base=493,
-	murkmire_base=2295,rootwhisper_base=2295,brightthroatvillage_base=2295,lilmothcity_base=2295,
-	imperialcity_base=1186,
-	wrothgar_base=1340,
-	hewsbane_base=1351,
-	goldcoast_base=1431,anvilcity_base=1431,kvatchcity_base=1431,
-	vvardenfell_base=1882,
-	clockwork_base=2027,brassfortress_base=2027,
-	summerset_base=2191,lillandrill_base=2191,
-	artaeum_base=2240,
-	blackreach_base=2655,
-	u28_blackreach_base=2861,
-	u38_apocrypha_base=3636,
+	[584]=1186,--Imperial City
+	[684]=1340,--Wrothgar
+	[816]=1351,--Hew's Bane
+	[823]=1431,--Gold Coast
+	[849]=1882,--Vvardenfell
+	[980]=2027,--Clockwork City
+	[981]=2027,--Clockwork City Brass Fortress
+	[1011]=2191,--Summerset
+	[1027]=2240,--Arteum
+	[726]=2295,--Murkmire
+	[1086]=2412,--Northern Elsweyr
+	[1133]=2566,--Southern Elsweyr
+	[1160]=2655,--Greymoor: Western Skyrim
+	[1161]=2655,--Greymoor: Blackreach: Greymoor Caverns
+	[1207]=2861,--Markarth: The Reach
+	[1208]=2861,--Markarth: Blackreach: Arkthzand Cavern
+	[1261]=2981,--Blackwood
+	[1286]=3144,--Deadlands
+	[1318]=3269,--High Isle
+	[1383]=3500,--Firesong
+	[1414]=3636,--Necrom
+	[1413]=3636,--Apocrypha
+	[1443]=3948,--Gold Road
+	[1502]=4404,--West/East Solstice
+	[36]=4766,--Jerall
 	u48_overland_base_west=4404,
 	u48_overland_base_east=4460,
 }
@@ -4193,7 +4180,7 @@ end
 local function GetFishingAchievement(subzone)
 --	/script local AchName=GetAchievementCriterion(2295,7) StartChatInput(AchName)
 	if SavedVars.AllFish then return {[1]=true,[2]=true,[3]=true,[4]=true} end
-	local id=FishingZones[subzone] or FishingZones[GetCurrentMapZoneIndex()]
+	local id=FishingZones[subzone] or FishingZones[GetZoneId(GetCurrentMapZoneIndex())]
 	if id then
 		local total={Lake=0,Foul=0,River=0,Salt=0,Oily=0,Mystic=0,Running=0}
 		for i=1,GetAchievementNumCriteria(id) do
