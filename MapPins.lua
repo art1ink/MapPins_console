@@ -4156,10 +4156,10 @@ local CustomPins={	--Types
 		[4690]={name="pinType_Wave_Tossed_Missives",done=false,ach=true,maxDistance=0.05,level=101,texture="/esoui/art/icons/achievement_su_flavor_01.dds",k=1}	
 		},
 	}
-local PinsAva={[1]=true,[2]=true,[3]=true,[4]=true,[5]=true,[6]=true,[7]=true,[8]=true,[17]=true,[21]=true}
-local PinsNirn={[1]=true,[2]=true,[3]=true,[4]=true,[5]=true,[6]=true,[7]=true,[8]=true,[9]=true,[10]=true,[11]=true,[12]=true,[13]=true,[14]=true,[15]=true,[16]=true,[17]=true,[18]=true,[19]=true,[20]=true,[22]=true,[23]=true,[24]=true,[25]=true,[27]=true,[28]=true,[29]=true,[30]=true,[31]=true,[32]=true,[33]=true,[34]=true}
+local PinsAva={[1]=true,[2]=true,[3]=true,[5]=true,[6]=true,[7]=true,[8]=true,[17]=true,[21]=true}
+local PinsNirn={[1]=true,[2]=true,[3]=true,[5]=true,[6]=true,[7]=true,[8]=true,[9]=true,[10]=true,[11]=true,[12]=true,[13]=true,[14]=true,[15]=true,[16]=true,[17]=true,[18]=true,[19]=true,[20]=true,[22]=true,[23]=true,[24]=true,[25]=true,[27]=true,[28]=true,[29]=true,[30]=true,[31]=true,[32]=true,[33]=true,[34]=true}
 local PinsImperial={[3]=true,[5]=true,[7]=true,[8]=true,[17]=true,[26]=true}
-local PinsJerall={[3]=true,[4]=true,[5]=true,[6]=true,[7]=true,[8]=true,[17]=true}
+local PinsJerall={[3]=true,[7]=true,[8]=true,[17]=true}
 --	/script local name,_,_,icon=GetAchievementInfo(3295) CHAT_ROUTER:AddSystemMessage(icon)
 --	/script CHAT_ROUTER:AddSystemMessage(ZO_AchievementsContentsCategoriesScrollChildZO_IconHeader12Icon:GetTextureFileName())
 --	/script CHAT_ROUTER:AddSystemMessage(GetCollectibleIcon(912))
