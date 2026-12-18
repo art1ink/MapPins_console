@@ -1,7 +1,7 @@
 MapPins_Localization = MapPins_Localization or {}
 MapPins_Localization["fr"] = {
 		--Water
-		Lake="Lac",Foul="Sale",River="Rivière",Salt="Mer",Oily="Huile",Mystic="Mystique",Running="courante",
+		Lake="Lac",Foul="Sale",River="Rivière",Salt="Mer",Oily="Huile",Mystic="Mystique",
 		--Portals
 		Portals="Portails",Celestial_Rifts="Failles célestes",Dark_Fissures="Fissures noires",Oblivion_Portals="Portails d'Oblivion",Shadow_Fissures="Fissures d'ombres",Lava_Lashers="Fouetteurs de lave",Soul_Reaper="Faucheuse d'âme",
 		--Filters

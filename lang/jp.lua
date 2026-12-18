@@ -1,7 +1,7 @@
 MapPins_Localization = MapPins_Localization or {}
 MapPins_Localization["jp"] = {
 		--Water
-		Lake="湖",Foul="汚水",River="川",Salt="塩水",Oily="油",Mystic="秘術",Running="Running",
+		Lake="湖",Foul="汚水",River="川",Salt="塩",Oily="油",Mystic="秘術",
 		--Portals
 		Portals="ポータル",Celestial_Rifts="セレスティアルのリフトs",Dark_Fissures="闇の裂け目",Oblivion_Portals="オブリビオンのポータル",Shadow_Fissures="影の亀",Lava_Lashers="溶岩の管理者",Soul_Reaper="ソウルリーパー",
 		--Filters

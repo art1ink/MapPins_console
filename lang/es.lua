@@ -1,7 +1,7 @@
 MapPins_Localization = MapPins_Localization or {}
 MapPins_Localization["es"] = {--provided by EthanC-Sleepzone 1.98.7
 		-- Agua
-		Lake = "Lago", Foul = "Sucia", River = "Río", Salt = "Salada", Oily = "Aceitosa", Mystic = "Mística", Running = "Corriente",
+		Lake = "Lago", Foul = "Sucia", River = "Río", Salt = "Salada", Oily = "Aceitos", Mystic = "Mística",
 		-- Portales
 		Portals = "Portales", Celestial_Rifts = "Fisuras celestiales", Dark_Fissures = "Fisuras oscuras", Oblivion_Portals = "Portales de Oblivion", Shadow_Fissures = "Fisuras sombrías", Lava_Lashers = "Apaciguador de la lava",Soul_Reaper="Segador de almas",
 		-- Filtros

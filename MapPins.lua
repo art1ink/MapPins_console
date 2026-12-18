@@ -3851,7 +3851,7 @@ local FishingZones={
 	u48_overland_base_east=4460,
 }
 local FishingAchievements={[471]=true,[472]=true,[473]=true,[474]=true,[475]=true,[477]=true,[478]=true,[479]=true,[480]=true,[481]=true,[483]=true,[484]=true,[485]=true,[486]=true,[487]=true,[489]=true,[490]=true,[491]=true,[492]=true,[493]=true,[916]=true,[1186]=true,[1339]=true,[1340]=true,[1351]=true,[1431]=true,[1882]=true,[2191]=true,[2240]=true,[2295]=true,[2412]=true,[2566]=true,[2655]=true,[2861]=true,[2981]=true,[3144]=true,[3269]=true,[3500]=true,[3636]=true,[3948]=true,[4404]=true,[4460]=true,[4691]=true,[4766]=true}
-local FishingBugFix={[473]={[3]="River"},[2027]={[8]="Oily"},[472]={[1]="Foul"}}
+local FishingBugFix={[473]={[3]="River"},[2027]={[8]="Oily"}}
 local Volendrung={ava_whole={
 --ALLIANCE_ALDMERI_DOMINION
 {.483,.791,1},
@@ -4182,20 +4182,22 @@ local function GetFishingAchievement(subzone)
 	if SavedVars.AllFish then return {[1]=true,[2]=true,[3]=true,[4]=true} end
 	local id=FishingZones[subzone] or FishingZones[GetZoneId(GetCurrentMapZoneIndex())]
 	if id then
-		local total={Lake=0,Foul=0,River=0,Salt=0,Oily=0,Mystic=0,Running=0}
+		local total={Lake=0,Foul=0,River=0,Salt=0,Oily=0,Mystic=0}
 		for i=1,GetAchievementNumCriteria(id) do
 			local AchName,a,b=GetAchievementCriterion(id,i)
 			if FishingBugFix[id] and FishingBugFix[id][i] then
 				total[ FishingBugFix[id][i] ]=total[ FishingBugFix[id][i] ]+b-a
 			else
-				for water in pairs(total) do
-					if string.match(AchName,"("..Loc(water)..")")~=nil then
+				AchName = AchName:lower()
+				for water in pairs(total) do			
+					if AchName:find(Loc(water):lower(), 1, true) then
+					--if string.match(AchName,"("..Loc(water)..")")~=nil then
 						total[water]=total[water]+b-a
 					end
 				end
 			end
 		end
-		total.Salt=total.Salt+total.Mystic total.Foul=total.Foul+total.Oily total.River=total.River+total.Running
+		total.Salt=total.Salt+total.Mystic total.Foul=total.Foul+total.Oily total.River=total.River
 		return {[1]=total.Foul>0,[2]=total.River>0,[3]=total.Salt>0,[4]=total.Lake>0}
 	end
 	return false

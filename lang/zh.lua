@@ -1,7 +1,7 @@
 MapPins_Localization = MapPins_Localization or {}
 MapPins_Localization["zh"] = {--provided by @ADGbehCFI 1.98
 		--Water
-		Lake="湖泊",Foul="脏水",River="河流",Salt="咸水",Oily="油污",Mystic="神秘",Running="Running",
+		Lake="湖泊",Foul="脏水",River="河流",Salt="咸水",Oily="油污",Mystic="神秘",
 		--Portals
 		Portals="传送门",Celestial_Rifts="天界裂缝",Dark_Fissures="黑暗裂缝",Oblivion_Portals="湮灭传送门",Shadow_Fissures="阴影裂缝",Lava_Lashers="岩浆驯服者",Soul_Reaper="灵魂收割装置",
 		--Filters
