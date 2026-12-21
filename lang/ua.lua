@@ -1,6 +1,7 @@
 MapPins_Localization = MapPins_Localization or {}
 MapPins_Localization["ua"] = {--provided by Astaro'I, Eric_m 1.89
-		Lake="Озеро",Foul="Стічні води",River="Річка",Salt="Морська вода",Oily="Масляниста",Mystic="Містична",--Water
+		--Water
+		Lake="Озерна",Foul="Стічна",River="Річкова",Salt="Морська",Oily="Масляниста",Mystic="Містична",
 		--Portals
 		Portals="Портали",Celestial_Rifts="Небесні розколини",Dark_Fissures="Темні тріщини",Oblivion_Portals="Портали Облівіона",Shadow_Fissures="Тіньові тріщини",Lava_Lashers="Лавові жерла",Soul_Reaper="Жнець Душ",
 		--Filters
